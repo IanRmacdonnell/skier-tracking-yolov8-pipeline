@@ -1,0 +1,5 @@
+[
+  {"frame": 1, "track_id": "primary-skier", "box": [11, 10, 51, 90], "confidence": 0.94},
+  {"frame": 2, "track_id": "primary-skier", "box": [15, 13, 55, 93], "confidence": 0.91},
+  {"frame": 3, "track_id": "primary-skier", "box": [80, 20, 110, 80], "confidence": 0.52}
+]
