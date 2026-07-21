@@ -1,5 +1,8 @@
 # Skier Tracking YOLOv8 Pipeline
 
+[![CI](https://github.com/IanRmacdonnell/skier-tracking-yolov8-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/IanRmacdonnell/skier-tracking-yolov8-pipeline/actions/workflows/ci.yml)
+[![Case study](https://img.shields.io/badge/live-case_study-1496b8)](https://ianrmacdonnell.github.io/skier-tracking-yolov8-pipeline/)
+
 **YOLOv8 skier-tracking pipeline for learning computer vision and data engineering: labeling video, training detection models, tracking frames, and exporting quality metrics.**
 
 This project tracks one skier through video using YOLOv8, OpenCV tracking, manual keyframes, custom one-class training, and a data pipeline that turns frame-level model decisions into structured analytics outputs.
@@ -203,6 +206,6 @@ Technical version:
 
 - Move processed outputs to cloud/object storage style paths.
 - Add a small SQL or DuckDB notebook for querying tracking quality.
-- Add automated tests for time parsing, skip ranges, and data pipeline outputs.
-- Add a lightweight demo video or GIF if licensing allows.
+- Expand automated tests to cover time parsing, skip ranges, and CLI integration.
+- Add a licensed demo video or GIF when a shareable source clip is available.
 - Track multiple skiers with IDs once the single-skier pipeline is stable.

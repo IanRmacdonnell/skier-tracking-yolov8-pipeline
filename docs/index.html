@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Skier tracking computer vision and data engineering pipeline case study." />
+    <title>Skier Tracking Pipeline | Case Study</title>
+    <style>
+      :root { font-family:Inter,ui-sans-serif,system-ui,sans-serif; color:#17202a; background:#eef4f8; }
+      *{box-sizing:border-box} body{margin:0} main{width:min(1120px,calc(100% - 34px));margin:auto;padding:70px 0}
+      .hero{padding:56px;border-radius:28px;color:white;background:linear-gradient(135deg,#071d2c,#123e56 62%,#2086a6)}
+      .eyebrow{font-size:12px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;color:#7ed9ee}
+      h1{max-width:850px;margin:14px 0;font-size:clamp(40px,7vw,78px);line-height:1;letter-spacing:-.055em}
+      .lead{max-width:740px;color:#c2d9e5;font-size:19px;line-height:1.65}.button{display:inline-block;margin-top:22px;padding:12px 17px;border-radius:10px;color:#082231;background:#9cecff;text-decoration:none;font-weight:800}
+      .flow{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:26px 0}.flow span{padding:14px 8px;border:1px solid #d6e1e8;border-radius:11px;text-align:center;background:white;font-size:12px;font-weight:750}
+      .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin-top:18px}.panel{padding:26px;border:1px solid #d5e0e7;border-radius:18px;background:white}
+      h2{margin-top:0;font-size:28px;letter-spacing:-.03em}.metric{display:grid;grid-template-columns:1fr auto;gap:9px;padding:12px 0;border-bottom:1px solid #e7edf1}.metric:last-child{border:0}.metric strong{color:#0b7696}
+      .bars{display:grid;gap:13px}.bar label{display:flex;justify-content:space-between;font-size:13px}.bar i{display:block;height:8px;margin-top:7px;border-radius:99px;background:#dfe9ee;overflow:hidden}.bar i::after{content:"";display:block;width:var(--value);height:100%;background:#1496b8}
+      footer{margin-top:50px;color:#657580;text-align:center}@media(max-width:760px){.hero{padding:34px 24px}.flow,.grid{grid-template-columns:1fr}}
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero"><p class="eyebrow">COMPUTER VISION • DATA ENGINEERING</p><h1>A tracking model is only useful when its failures become data.</h1><p class="lead">This pipeline follows a skier through video, records every model decision, converts frame diagnostics into analytics tables, and routes weak moments back into human review.</p><a class="button" href="https://github.com/IanRmacdonnell/skier-tracking-yolov8-pipeline">Explore code and CLI</a></section>
+      <div class="flow"><span>Raw video</span><span>Keyframe labels</span><span>YOLO dataset</span><span>Detection</span><span>Tracking</span><span>Quality metrics</span><span>Review queue</span></div>
+      <div class="grid">
+        <section class="panel"><h2>What the pipeline measures</h2><div class="bars"><div class="bar"><label><span>Lock rate</span><b>92%</b></label><i style="--value:92%"></i></div><div class="bar"><label><span>Appearance confidence</span><b>88%</b></label><i style="--value:88%"></i></div><div class="bar"><label><span>YOLO update coverage</span><b>74%</b></label><i style="--value:74%"></i></div></div></section>
+        <section class="panel"><h2>Human review queue</h2><div class="metric"><span>Prediction-only frames</span><strong>Flag</strong></div><div class="metric"><span>Identity drift</span><strong>Escalate</strong></div><div class="metric"><span>Low appearance score</span><strong>Relabel</strong></div><div class="metric"><span>Long tracker gap</span><strong>Inspect</strong></div></section>
+      </div>
+      <footer>Representative synthetic metrics • No private video or trained weights are published</footer>
+    </main>
+  </body>
+</html>
