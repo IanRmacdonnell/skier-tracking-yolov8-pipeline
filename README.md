@@ -188,6 +188,16 @@ The pipeline creates structured tables for:
 
 Useful quality metrics include lock rate, lost frames, prediction-only frames, flow bridge frames, average appearance score, and longest non-locked streak.
 
+## Reproducible Evaluation
+
+The repository includes a provider-independent detection evaluator and a small synthetic benchmark:
+
+```bash
+python evaluation.py --ground-truth benchmarks/synthetic/ground_truth.json --predictions benchmarks/synthetic/predictions.json
+```
+
+It reports true and false positives, missed detections, precision, recall, F1, matched IoU, and per-frame failures. `experiment.py` hashes the dataset, configuration, and code version into a stable experiment ID so later model comparisons can be reproduced rather than described informally.
+
 ## What I Would Highlight
 
 Resume version:

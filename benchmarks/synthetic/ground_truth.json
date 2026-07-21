@@ -1,0 +1,5 @@
+[
+  {"frame": 1, "track_id": "skier-1", "box": [10, 10, 50, 90]},
+  {"frame": 2, "track_id": "skier-1", "box": [14, 12, 54, 92]},
+  {"frame": 3, "track_id": "skier-1", "box": [18, 14, 58, 94]}
+]
