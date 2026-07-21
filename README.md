@@ -198,6 +198,14 @@ python evaluation.py --ground-truth benchmarks/synthetic/ground_truth.json --pre
 
 It reports true and false positives, missed detections, precision, recall, F1, matched IoU, and per-frame failures. `experiment.py` hashes the dataset, configuration, and code version into a stable experiment ID so later model comparisons can be reproduced rather than described informally.
 
+Prepare real annotations only when the footage can legally be shared:
+
+```bash
+python prepare_benchmark.py annotations/real_labels.csv --license "CC-BY-4.0" --source "Owned ski footage labeled by Ian" --output benchmarks/real
+```
+
+The preparation command rejects malformed or duplicate annotations, requires provenance and licensing, creates deterministic train/validation/test partitions, and writes a fingerprinted manifest.
+
 ## What I Would Highlight
 
 Resume version:
