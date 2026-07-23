@@ -3,6 +3,8 @@
 [![CI](https://github.com/IanRmacdonnell/skier-tracking-yolov8-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/IanRmacdonnell/skier-tracking-yolov8-pipeline/actions/workflows/ci.yml)
 [![Case study](https://img.shields.io/badge/live-case_study-1496b8)](https://ianrmacdonnell.github.io/skier-tracking-yolov8-pipeline/)
 
+![Skier tracking pipeline preview](assets/skier-tracking-preview.jpg)
+
 **YOLOv8 skier-tracking pipeline for learning computer vision and data engineering: labeling video, training detection models, tracking frames, and exporting quality metrics.**
 
 [Live case study](https://ianrmacdonnell.github.io/skier-tracking-yolov8-pipeline/) · [60–90 second demo guide](docs/demo-guide.md)
