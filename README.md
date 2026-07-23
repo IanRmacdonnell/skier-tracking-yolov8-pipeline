@@ -5,6 +5,8 @@
 
 **YOLOv8 skier-tracking pipeline for learning computer vision and data engineering: labeling video, training detection models, tracking frames, and exporting quality metrics.**
 
+[Live case study](https://ianrmacdonnell.github.io/skier-tracking-yolov8-pipeline/) · [60–90 second demo guide](docs/demo-guide.md)
+
 This project tracks one skier through video using YOLOv8, OpenCV tracking, manual keyframes, custom one-class training, and a data pipeline that turns frame-level model decisions into structured analytics outputs.
 
 ## At a Glance
@@ -16,6 +18,19 @@ This project tracks one skier through video using YOLOv8, OpenCV tracking, manua
 | Core workflow | Raw video -> labels -> YOLO dataset -> trained detector -> tracked frames -> diagnostics -> quality metrics -> review queue |
 | Tech stack | Python, YOLOv8/Ultralytics, OpenCV, NumPy, CSV/JSON, optional Polars/Parquet |
 | Best portfolio signal | Connects model output to practical data engineering, quality checks, and human review |
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Video["Legally usable ski video"] --> Labels["Keyframe labeling and audit"]
+    Labels --> Dataset["Versioned YOLO dataset"]
+    Dataset --> Model["YOLOv8 training and inference"]
+    Model --> Tracker["Detection + OpenCV tracking"]
+    Tracker --> Logs["Frame diagnostics and summaries"]
+    Logs --> Quality["Metrics and review queue"]
+    Quality --> Labels
+```
 
 ## About / Examples
 
